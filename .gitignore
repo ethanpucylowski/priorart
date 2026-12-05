@@ -1,0 +1,17 @@
+# Large/derived data — regenerate with scripts/download_data.py + prepare_data.py
+data/raw/
+data/processed/*.parquet
+!data/processed/idea_pitches.parquet
+models/indexes/
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+.cache/
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.pytest_cache/
+space_build/
+*Zone.Identifier
+.venv/

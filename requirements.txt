@@ -1,0 +1,19 @@
+# Python 3.11+ (developed on 3.13). Install PyTorch for your CUDA version first if you
+# have a GPU: https://pytorch.org/get-started/locally/  — then: pip install -r requirements.txt
+torch>=2.4
+sentence-transformers==6.3.0
+transformers==5.24.1
+accelerate==1.16.0
+datasets==5.2.0
+bm25s==0.3.17
+PyStemmer==3.1.0
+faiss-cpu==1.16.0
+anthropic==2.14.0
+gradio==6.32.0
+numpy==2.5.3
+pandas==3.0.5
+pyarrow==26.0.1
+matplotlib==3.11.2
+tabulate==0.10.0
+pytest==9.1.1
+jupyter

@@ -1,0 +1,8 @@
+case,top-1 (cross-encoder),CE score@1,margin@1-5
+in-domain idea,,4.97,1.33
+very short,Research Development of Machine translation and Large Language Model,8.52,0.48
+typos,Fine-tune BERT with Sparse Self-Attention Mechanism,-1.87,1.76
+non-English (Spanish),A Recursive Statistical Translation Model *,2.27,5.09
+off-domain (biology),Analysis of Video Feature Learning in Two- Stream Cnns on the Example of Zebrafi,-9.52,0.9
+off-domain (cooking),Visual Semantic Navigation Using Scene Priors,-10.81,0.24
+already-famous idea,BEIT: BERT Pre-Training of Image Transformers,5.77,1.66

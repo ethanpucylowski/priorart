@@ -1,0 +1,22 @@
+{
+  "system": "dense(bge-small)",
+  "n_queries": 450,
+  "ms_per_query": 12.3,
+  "overall": {
+    "R@5": 51.4,
+    "R@20": 65.6,
+    "R@100": 79.9,
+    "MRR": 40.3,
+    "nDCG@10": 43.6
+  },
+  "litsearch_table3": {
+    "inline_broad_R@20": 58.1,
+    "inline_spec_R@5": 50.6,
+    "inline_spec_R@20": 67.2,
+    "author_broad_R@20": 63.0,
+    "author_spec_R@5": 56.6,
+    "author_spec_R@20": 68.6,
+    "avg_broad_R@20": 59.3,
+    "avg_spec_R@5": 53.5
+  }
+}

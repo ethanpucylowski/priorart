@@ -1,0 +1,13 @@
+{
+  "train": 116273,
+  "val": 3714,
+  "by_kind": {
+    "title": 60000,
+    "citation": 59987
+  },
+  "hard_negative_ranks": [
+    5,
+    30
+  ],
+  "excluded_gold_papers": 574
+}

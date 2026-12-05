@@ -1,0 +1,5 @@
+{
+  "hybrid (no rerank)": 38.0,
+  "hybrid + CE rerank@50": 2167.8,
+  "hybrid + CE rerank@50 + OpenAlex": 3781.2
+}

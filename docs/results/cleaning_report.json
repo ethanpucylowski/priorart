@@ -1,0 +1,17 @@
+{
+  "cleaning": {
+    "n_papers": 64183,
+    "filled_abstracts": 7979,
+    "filled_titles": 5697,
+    "fixed_titles": 5489,
+    "truncated_abstracts": 1605,
+    "still_empty": 10
+  },
+  "n_queries": 597,
+  "split_sizes": {
+    "test": 450,
+    "dev": 147
+  },
+  "n_gold_papers": 574,
+  "gold_with_empty_text_after_cleaning": 0
+}

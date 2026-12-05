@@ -1,0 +1,22 @@
+{
+  "system": "hybrid(bm25(k1=0.9,b=0.4)+dense(bge-small))>rerank(ms-marco-MiniLM-L6-v2,top50,fuse0.5)",
+  "n_queries": 450,
+  "ms_per_query": 12.1,
+  "overall": {
+    "R@5": 63.3,
+    "R@20": 72.6,
+    "R@100": 82.3,
+    "MRR": 50.3,
+    "nDCG@10": 53.9
+  },
+  "litsearch_table3": {
+    "inline_broad_R@20": 55.9,
+    "inline_spec_R@5": 59.8,
+    "inline_spec_R@20": 70.4,
+    "author_broad_R@20": 74.1,
+    "author_spec_R@5": 76.1,
+    "author_spec_R@20": 84.3,
+    "avg_broad_R@20": 60.1,
+    "avg_spec_R@5": 67.6
+  }
+}
